@@ -11,7 +11,6 @@ body {
     line-height: 1.5;
 }
 
-
 header {
     background-color: #000000;
     color: white;
@@ -38,7 +37,6 @@ header {
     margin-left: auto;
 }
 
-
 .hero-banner {
     
     width: 100%;
@@ -54,7 +52,6 @@ header {
     object-position: top center;
     display: block;
 }
-
 
 .promocao-secao {
     padding: 45px 6% 60px 6%;
@@ -121,21 +118,17 @@ header {
     color: #cccccc;
 }
 
-
 .banner-inferior {
     width: 100%;
     height: 1000px;
     overflow: hidden;
 }
 
-
 .sobre-conteudo {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 60px;
 }
-
 
 .sobre-texto-bloco {
     flex: 1;
@@ -146,10 +139,9 @@ header {
     font-size: 14px;
     line-height: 1.65;
     color: var(--branco);
-    margin-bottom: 16px;
-    text-align: left;
+    
+    text-align: center;
 }
-
 
 .faixa-formulario {
     background-color: #b85d22;
@@ -225,10 +217,11 @@ header {
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: #d97736; 
-    margin-bottom: 35px;
-    border-left: 5px solid #d97736;
-    padding-left: 15px;
+    color: #d97736;
+    text-align: center;
+    margin: 0 auto 35px auto;
+    border-left: none;
+    padding-left: 0;
 }
 
 .sobre-conteudo {
@@ -241,6 +234,7 @@ header {
     height: 260px;
     width: auto;
     border-radius: 8px;
+    margin: 50px;
 }
 
 .sobre-conteudo p {
@@ -248,7 +242,6 @@ header {
     color: #e0e0e0;
     
 }
-
 
 .formulario {
     max-width: 600px;      
@@ -303,12 +296,10 @@ header {
     border-color: #d97736;
 }
 
-
 .formulario textarea {
     min-height: 140px;
     resize: vertical;
 }
-
 
 #enviar {
     margin-top: 5px;
@@ -330,7 +321,6 @@ header {
     background-color: #b85d22;
     transform: translateY(-2px);
 }
-
 
 footer {
     background-color: #111;
